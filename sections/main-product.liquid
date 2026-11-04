@@ -491,7 +491,7 @@
                         }
                       </style>
                     {%- endif -%}
-
+{% unless product.metafields.atc.toggle.value %}
                     <button
                       id="main-product_buy"
                       type="submit"
@@ -524,6 +524,7 @@
                     {%- if block.settings.show_payment_button and product.template_suffix != 'pre-order' -%}
                       {{ form | payment_button }}
                     {%- endif -%}
+                    {% endunless %}
                   </div>
                   </div>
 
