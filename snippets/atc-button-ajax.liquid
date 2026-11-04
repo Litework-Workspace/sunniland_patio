@@ -25,6 +25,7 @@ Variables:
 {% endfor %}
 
 {% assign available_prod_grid_item = product.selected_or_first_available_variant.available %}
+{% unless product.metafields.atc.toggle.value %}
 <a 
   tabindex="0"
   role="link"
@@ -55,3 +56,4 @@ Variables:
     {{- 'product.form.sold_out' | t -}}
   {%- endif -%}
 </a>
+{% endunless %}
