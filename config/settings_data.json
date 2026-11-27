@@ -79,11 +79,11 @@
           "p {font-size: 16px;}"
         ],
         "settings": {
-          "enable_bar": false,
+          "enable_bar": true,
           "home_page_only": false,
           "background": "#000000",
           "text_color": "#ffffff",
-          "content": "This Labor Day, upgrade your patio! Shop $1,000 or more online and get $100 off!",
+          "content": "Holiday Sale is here, upgrade your patio! Get $100 on orders of $1000+",
           "link": "shopify://collections"
         }
       },
